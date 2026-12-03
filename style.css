@@ -1,3 +1,13 @@
+:root{
+    --text-main:#f8fafc;
+    --bg-page:#0f172a;
+    --border-card:#334155;
+    --accent:#38bdf8;
+    --bg-card:#1e293b;
+    --border-subtle: #475569;
+    --text-footer: #64748b;
+}
+
 *{
     box-sizing: border-box;
     margin: 0;
@@ -6,8 +16,8 @@
 
 body{
     font-family: system-ui,-apple-system,sans-serif;
-    background-color: #0f172a;
-    color: #f8fafc;
+    background-color: var(--bg-page);
+    color: var(--text-main);
     min-height: 100vh;
     padding: 2rem 1rem;
 }
@@ -15,8 +25,8 @@ body{
     width: 100%;
     max-width: 420px;
     margin: 0 auto;
-    background-color: #1e293b;
-    border: 1px solid #334155;
+    background-color:var(--bg-card);
+    border: 1px solid var(--border-card);
     border-radius: 1rem;
     padding: 2rem 1.5rem;
     display: flex;
@@ -40,6 +50,10 @@ body{
     align-items: center;
     text-align: center;
 }
+
+.profile h1{
+    font-size: 1.5rem;
+}
 .profile p{
     color: #94a3b8;
 }
@@ -53,18 +67,30 @@ body{
     display: block;
     padding: 0.9rem 1rem;
     text-decoration: none;
-    color: #f8fafc;
-    border: 1px solid #475569;
+    background-color: var(--border-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
     border-radius: 0.75rem;
     font-weight: 600;
     transition: background-color 0.9s ease, transform 0.2s ease;
+
 }
 .links a:hover{
-    background-color: #38bdf8;
+    background-color: var(--accent);
     transform: translateY(-2px);
+    color: var(--bg-page);
+    border-color: var(--accent);
 }
 footer{
     font-size: 0.85rem;
-    color: #64748b;
+    color: var(--text-footer);
     text-align: center;
+}
+@media (min-width:600px) {
+    .profile h1{
+        font-size: 1.75rem;
+    }
+    .card{
+        padding: 2.5rem 2rem;
+    }
 }
